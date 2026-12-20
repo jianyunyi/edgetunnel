@@ -1,8 +1,6 @@
-name = "edgetunnel"
-main = "_worker.js"
+name = "openchatcode-pages"
+pages_build_output_dir = "."
 compatibility_date = "2025-11-04"
-keep_vars = true
-no_bundle = true
 
 [observability]
 enabled = true
