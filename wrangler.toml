@@ -2,14 +2,15 @@ name = "edgetunnel"
 main = "_worker.js"
 compatibility_date = "2025-11-04"
 keep_vars = true
+no_bundle = true
+
+[observability]
+enabled = true
+
+[observability.logs]
+enabled = true
+invocation_logs = true
 
 [[kv_namespaces]]
 binding = "KV"
 id = "e2eb382776e844129cbbc88b19189341"
-
-
-
-
-
-
-# deploy edgetunnel
